@@ -115,10 +115,10 @@ library*
 ### Fewest Points Scored in a Victory
 
 - Week 8: Jeremiah def. Matthew 87.48-86.9
+- Week 13: Jeremiah def. Adam 92.12-86.19
 - Week 2: Eric def. JP 92.28-61.62
 - Week 11: JP def. Jeremiah 93.28-72.75
 - Week 8: Chad def. Isaac 93.44-86.89
-- Week 7: Jeremiah def. David 93.46-80.86
 
 ------------------------------------------------------------------------
 
@@ -188,21 +188,21 @@ library*
 
 ### Past Week One Player Merchants
 
-- DeVonta Smith: 34.3% of total points for David
-- Chris Rodriguez Jr.: 32.2% of total points for Jeremiah
-- Caleb Williams: 30.8% of total points for Eric
-- Jahmyr Gibbs: 29.6% of total points for Adam
-- Chuba Hubbard: 26.9% of total points for Hank
+- Justin Jefferson: 26.8% of total points for JP
+- Matthew Golden: 25.6% of total points for Chad
+- Jahmyr Gibbs: 24.4% of total points for Adam
+- Zach Charbonnet: 23.9% of total points for Andrew
+- Drake London: 23.4% of total points for Isaac
 
 ------------------------------------------------------------------------
 
 ### Full Season One Player Merchants
 
-- Jahmyr Gibbs: 19.06% of total points for Adam
-- CeeDee Lamb: 18.63% of total points for Eric
-- Josh Allen: 17.74% of total points for Jeremiah
-- Jaxon Smith-Njigba: 17.61% of total points for Isaac
-- Joe Burrow: 16.24% of total points for Andrew
+- Jahmyr Gibbs: 19.33% of total points for Adam
+- CeeDee Lamb: 18.39% of total points for Eric
+- Josh Allen: 17.99% of total points for Jeremiah
+- Jaxon Smith-Njigba: 16.94% of total points for Isaac
+- Joe Burrow: 15.6% of total points for Andrew
 
 ------------------------------------------------------------------------
 
@@ -276,11 +276,11 @@ scores of 100, 110, and 120, his SOS rating would be (100 + 110 + 120) /
 
 ### Wins When Projected to Lose
 
-- Eric: 4 wins when projected to lose
+- Eric: 5 wins when projected to lose
+- Jeremiah: 4 wins when projected to lose
+- David: 3 wins when projected to lose
 - Hank: 3 wins when projected to lose
 - Isaac: 3 wins when projected to lose
-- Jeremiah: 3 wins when projected to lose
-- David: 2 wins when projected to lose
 - Adam: 1 win when projected to lose
 - Chad: 1 win when projected to lose
 - JP: 1 win when projected to lose
@@ -425,40 +425,40 @@ average, and higher would indicate your opponent scoring higher than
 
 ### Two Player Merchants
 
-- Adam: 33.6% of total points from Jahmyr Gibbs, Dak Prescott
-- Isaac: 30.5% of total points from Jaxon Smith-Njigba, Derrick Henry
-- Eric: 30.2% of total points from CeeDee Lamb, Brock Bowers
-- Andrew: 29.5% of total points from Joe Burrow, Bucky Irving
-- Matthew: 29.3% of total points from Javonte Williams, Trey McBride
-- Jeremiah: 29.3% of total points from Josh Allen, Puka Nacua
-- Hank: 29.2% of total points from Christian McCaffrey, Chuba Hubbard
-- David: 27.6% of total points from James Cook III, Patrick Mahomes
-- Chad: 26.7% of total points from Bijan Robinson, Jordan Love
-- JP: 26.7% of total points from Kenneth Walker III, Trevor Lawrence
+- Adam: 33.5% of total points from Jahmyr Gibbs, Dak Prescott
+- Eric: 29.6% of total points from CeeDee Lamb, Caleb Williams
+- Isaac: 29.5% of total points from Jaxon Smith-Njigba, Jared Goff
+- Andrew: 29.1% of total points from Joe Burrow, Bucky Irving
+- Matthew: 28.9% of total points from Javonte Williams, Trey McBride
+- Hank: 28.8% of total points from Christian McCaffrey, Brock Purdy
+- Jeremiah: 28.7% of total points from Josh Allen, Puka Nacua
+- Chad: 27.3% of total points from Bijan Robinson, Jordan Love
+- David: 27.3% of total points from James Cook III, Patrick Mahomes
+- JP: 26.2% of total points from Kenneth Walker III, Trevor Lawrence
 
 ------------------------------------------------------------------------
 
 ### Three Player Merchants
 
-- Adam: 43.4% of total points from Jahmyr Gibbs, Dak Prescott, Tee
+- Adam: 42.7% of total points from Jahmyr Gibbs, Dak Prescott, Tee
   Higgins
-- Isaac: 42.8% of total points from Jaxon Smith-Njigba, Derrick Henry,
-  Jared Goff
-- Matthew: 42.7% of total points from Javonte Williams, Trey McBride,
+- Hank: 42.5% of total points from Christian McCaffrey, Brock Purdy,
+  Chuba Hubbard
+- Matthew: 42.1% of total points from Javonte Williams, Trey McBride,
   Amon-Ra St. Brown
-- Hank: 42.6% of total points from Christian McCaffrey, Chuba Hubbard,
-  Brock Purdy
-- Andrew: 41.6% of total points from Joe Burrow, Bucky Irving, D’Andre
+- Isaac: 41.7% of total points from Jaxon Smith-Njigba, Jared Goff,
+  Derrick Henry
+- Andrew: 40.4% of total points from Joe Burrow, Bucky Irving, D’Andre
   Swift
-- Eric: 40.9% of total points from CeeDee Lamb, Brock Bowers, Caleb
-  Williams
-- Jeremiah: 40.9% of total points from Josh Allen, Puka Nacua, Matthew
+- Eric: 40.1% of total points from CeeDee Lamb, Caleb Williams, Brock
+  Bowers
+- Jeremiah: 39.5% of total points from Josh Allen, Puka Nacua, Matthew
   Stafford
-- David: 38.4% of total points from James Cook III, Patrick Mahomes,
-  Chris Olave
 - Chad: 38% of total points from Bijan Robinson, Jordan Love, Kyren
   Williams
-- JP: 36% of total points from Kenneth Walker III, Trevor Lawrence, Nico
-  Collins
+- David: 37.5% of total points from James Cook III, Patrick Mahomes,
+  Chris Olave
+- JP: 36.3% of total points from Kenneth Walker III, Trevor Lawrence,
+  Justin Jefferson
 
 ------------------------------------------------------------------------
